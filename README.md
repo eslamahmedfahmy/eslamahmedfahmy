@@ -1,8 +1,11 @@
 <h1 align="center">Hi, I'm Eslam Fahmy 👋</h1>
 
 <p align="center">
-  <b>Flutter developer</b> from Alexandria, Egypt.<br>
-  I build cross-platform mobile apps with clean architecture and UI that feels good to use.
+  I'm a Flutter Developer passionate about building scalable, high-performance, and visually polished cross-platform applications.
+</p>
+
+<p align="center">
+  I focus on writing clean, maintainable code using Clean Architecture, BLoC, and Firebase, with an emphasis on intuitive user experiences, efficient development, and practical problem-solving.
 </p>
 
 <p align="center">
