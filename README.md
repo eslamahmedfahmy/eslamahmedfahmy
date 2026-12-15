@@ -1,53 +1,85 @@
-<h1 align="center">Hi, I'm Eslam Fahmy 👋</h1>
+<div align="center">
+
+<img src="profile-banner.png" alt="Eslam Fahmy — Flutter Developer" width="100%">
+
+# Eslam Fahmy
+### Flutter Developer · Cross-Platform Applications · Clean Architecture
+
+<a href="https://www.linkedin.com/in/eslam-ahmed-fahmy-340220202/">LinkedIn</a> · <a href="https://github.com/eslamahmedfahmy">GitHub</a>
+
+**Building polished, maintainable Flutter applications with thoughtful user experiences and practical engineering.**
+
+</div>
+
+---
+
+## About me
+
+I'm a Flutter Developer focused on building user-friendly cross-platform applications with maintainable architecture and reliable state management.
+
+I enjoy turning ideas into practical software, with attention to code organization, responsive interfaces, API integration, and the details that make an app pleasant to use.
+
+My background in business operations and systems also helps me understand the workflows behind software requirements and approach development with a solution-oriented mindset.
+
+- **Core focus:** Flutter, Dart, Clean Architecture, BLoC / Cubit
+- **Application services:** Firebase, REST APIs, local persistence
+- **Engineering interests:** maintainability, responsive UI, practical problem-solving
+- **Open to:** Flutter opportunities and collaborative projects
+
+## Tech stack
 
 <p align="center">
-  I'm a Flutter Developer passionate about building scalable, high-performance, and visually polished cross-platform applications.
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-<p align="center">
-  I focus on writing clean, maintainable code using Clean Architecture, BLoC, and Firebase, with an emphasis on intuitive user experiences, efficient development, and practical problem-solving.
-</p>
+| Area | Technologies |
+| --- | --- |
+| Languages & framework | Dart, Flutter |
+| State management | BLoC, Cubit, Riverpod |
+| Architecture | Clean Architecture, feature-first structure, dependency injection |
+| Backend & APIs | Firebase, REST APIs, Dio |
+| Local data | Hive, SQLite, Drift, Shared Preferences |
+| UI & experience | Responsive layouts, animations, Lottie, charts |
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/eslam-ahmed-fahmy-340220202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:eslam50080@yahoo.com"><img src="https://img.shields.io/badge/Email-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" alt="Email"></a>
-</p>
+## Featured projects
 
-Open to full-time Flutter roles and freelance projects. Always learning.
+A selection of Flutter applications demonstrating different areas of mobile development.
 
-## 🛠 What I work with
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-- **State management:** Bloc / Cubit, Riverpod
-- **Architecture:** Clean Architecture, feature-first structure, dependency injection (get_it)
-- **Data:** Firebase (Auth, Firestore, Storage, FCM), REST APIs (Dio), Hive, SQLite / Drift, Shared Preferences
-- **UI:** custom animations, responsive layouts, charts, Lottie, neumorphic design
-
-## 🚀 Featured projects
-
-| Project | Screenshots | What it is |
+| Project | Overview | Focus |
 | --- | --- | --- |
-| **[Habitly](https://github.com/eslamahmedfahmy/habit_tracker)** | <img src="https://raw.githubusercontent.com/eslamahmedfahmy/habit_tracker/main/docs/screenshots/today.png" width="110"> <img src="https://raw.githubusercontent.com/eslamahmedfahmy/habit_tracker/main/docs/screenshots/stats.png" width="110"> | Offline-first habit tracker with streaks, stats and daily reminders.<br>*Riverpod, Drift (SQLite), local notifications* |
-| **[Cal AI](https://github.com/eslamahmedfahmy/calories_scaner)** | <img src="https://raw.githubusercontent.com/eslamahmedfahmy/calories_scaner/main/assets/screenshots/h1.png" width="110"> | AI calorie tracker: photo of a meal in, calories and macros out.<br>*Cubit, Groq AI, fl_chart* |
-| **[Flutter Pokedex](https://github.com/eslamahmedfahmy/pokedex_app)** | <img src="https://raw.githubusercontent.com/eslamahmedfahmy/pokedex_app/main/screenshots/home.png" width="110"> <img src="https://raw.githubusercontent.com/eslamahmedfahmy/pokedex_app/main/screenshots/pokemon-info-base-stats.png" width="110"> | Animated Pokedex with offline caching.<br>*Clean Architecture, Bloc, Hive, Dio* |
-| **[Chat App](https://github.com/eslamahmedfahmy/chat_app-fully-functional)** | <img src="https://raw.githubusercontent.com/eslamahmedfahmy/chat_app-fully-functional/main/docs/screenshots/chats.png" width="110"> <img src="https://raw.githubusercontent.com/eslamahmedfahmy/chat_app-fully-functional/main/docs/screenshots/conversation.png" width="110"> | Real-time chat with auth, media sharing and push notifications.<br>*Firebase, FCM, Google Sign-In* |
-| **[Bookly](https://github.com/eslamahmedfahmy/bookly_app)** | <img src="https://raw.githubusercontent.com/eslamahmedfahmy/bookly_app/main/screenshots/home.png" width="110"> <img src="https://raw.githubusercontent.com/eslamahmedfahmy/bookly_app/main/screenshots/details.png" width="110"> | Book discovery and search app.<br>*Bloc, Dio, go_router, Hive, get_it* |
-| **[Adaptive Dashboard](https://github.com/eslamahmedfahmy/adaptive_dashboard)** | <img src="https://raw.githubusercontent.com/eslamahmedfahmy/adaptive_dashboard/main/docs/screenshots/mobile.png" width="110"> <img src="https://raw.githubusercontent.com/eslamahmedfahmy/adaptive_dashboard/main/docs/screenshots/tablet.png" width="170"> | Finance dashboard that re-lays out for mobile, tablet and desktop.<br>*Bloc/Cubit, fl_chart, adaptive layout* |
+| [Cal AI](https://github.com/eslamahmedfahmy/calories_scaner) | AI-assisted calorie tracking using meal photos and nutrition estimates. | Cubit · AI integration · Charts |
+| [Habitly](https://github.com/eslamahmedfahmy/habit_tracker) | Offline-first habit tracker with streaks, statistics, and reminders. | Riverpod · Local database · Notifications |
+| [Flutter Pokedex](https://github.com/eslamahmedfahmy/pokedex_app) | Animated Pokédex experience with offline caching. | Clean Architecture · BLoC · Hive · Dio |
+| [Chat App](https://github.com/eslamahmedfahmy/chat_app-fully-functional) | Messaging application with authentication and media sharing. | Firebase · FCM |
+| [Bookly](https://github.com/eslamahmedfahmy/bookly_app) | Book discovery and search application. | BLoC · Dio · go_router · Hive |
+| [Adaptive Dashboard](https://github.com/eslamahmedfahmy/adaptive_dashboard) | Finance dashboard with layouts for different screen sizes. | BLoC / Cubit · Responsive UI · Charts |
 
-**Also built:** [Neumorphic TimeKit](https://github.com/eslamahmedfahmy/Neumorphic-Analog-Clockify) (alarm, clock, stopwatch) · [Medical Appointments UI](https://github.com/eslamahmedfahmy/medical_ui_app) (booking flow with maps and payment screens)
+### More projects
 
-## 📊 GitHub stats
+- [Neumorphic TimeKit](https://github.com/eslamahmedfahmy/Neumorphic-Analog-Clockify) — clock, alarm, and stopwatch experience.
+- [Medical Appointments UI](https://github.com/eslamahmedfahmy/medical_ui_app) — appointment booking interface.
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=eslamahmedfahmy&show_icons=true&hide_border=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslamahmedfahmy&layout=compact&hide_border=true" alt="Top languages">
+## Beyond code
+
+I bring a practical understanding of business operations, workflows, and systems. This helps me look beyond individual screens and think about how software features support users and day-to-day operations.
+
+## GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=eslamahmedfahmy&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslamahmedfahmy&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
 </p>
 
-## 📫 Get in touch
+## Let's connect
 
-LinkedIn: [eslam-ahmed-fahmy](https://www.linkedin.com/in/eslam-ahmed-fahmy-340220202) · Email: eslam50080@yahoo.com
+I'm interested in connecting with developers, exchanging ideas, and exploring meaningful Flutter projects.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/eslam-ahmed-fahmy-340220202/">LinkedIn</a> ·
+  <a href="https://github.com/eslamahmedfahmy">GitHub</a>
+</p>
+
+<p align="center"><i>Building better applications, one feature at a time.</i></p>
