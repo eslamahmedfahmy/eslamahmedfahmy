@@ -66,13 +66,6 @@ A selection of Flutter applications demonstrating different areas of mobile deve
 
 I bring a practical understanding of business operations, workflows, and systems. This helps me look beyond individual screens and think about how software features support users and day-to-day operations.
 
-## GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=eslamahmedfahmy&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslamahmedfahmy&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
-</p>
-
 ## Let's connect
 
 I'm interested in connecting with developers, exchanging ideas, and exploring meaningful Flutter projects.
