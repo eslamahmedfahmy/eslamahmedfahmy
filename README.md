@@ -5,7 +5,7 @@
 # Eslam Fahmy
 ### Flutter Developer · Cross-Platform Applications · Clean Architecture
 
-<a href="https://www.linkedin.com/in/eslam-ahmed-fahmy-340220202/">LinkedIn</a> · <a href="https://github.com/eslamahmedfahmy">GitHub</a>
+<a href="https://www.linkedin.com/in/eslamfahmy1">LinkedIn</a> · <a href="https://github.com/eslamahmedfahmy">GitHub</a>
 
 **Building polished, maintainable Flutter applications with thoughtful user experiences and practical engineering.**
 
@@ -78,7 +78,7 @@ I bring a practical understanding of business operations, workflows, and systems
 I'm interested in connecting with developers, exchanging ideas, and exploring meaningful Flutter projects.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eslam-ahmed-fahmy-340220202/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/eslamfahmy1">LinkedIn</a> ·
   <a href="https://github.com/eslamahmedfahmy">GitHub</a>
 </p>
 
