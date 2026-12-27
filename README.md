@@ -54,7 +54,7 @@ A selection of Flutter applications demonstrating different areas of mobile deve
 | [Flutter Pokedex](https://github.com/eslamahmedfahmy/pokedex_app) | Animated Pokédex experience with offline caching. | 14 |
 | [Chat App](https://github.com/eslamahmedfahmy/chat_app-fully-functional) | Messaging application with authentication and media sharing. | 15 |
 | [Bookly](https://github.com/eslamahmedfahmy/bookly_app) | Book discovery and search application. | 34 |
-| [Adaptive Dashboard](https://github.com/eslamahmedfahmy/adaptive_dashboard) | Finance dashboard with layouts for different screen sizes. | 14 |
+| [Adaptive Dashboard](https://github.com/eslamahmedfahmy/adaptive_dashboard) | Finance dashboard with layouts for different screen sizes. | 16 |
 
 ### More projects
 
