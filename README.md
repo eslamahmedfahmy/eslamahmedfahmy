@@ -21,7 +21,6 @@ I enjoy turning ideas into practical software, with attention to code organizati
 
 My background in business operations and systems also helps me understand the workflows behind software requirements and approach development with a solution-oriented mindset.
 
-- **Core focus:** Flutter, Dart, Clean Architecture, BLoC / Cubit
 - **Application services:** Firebase, REST APIs, local persistence
 - **Engineering interests:** maintainability, responsive UI, practical problem-solving
 - **Open to:** Flutter opportunities and collaborative projects
@@ -48,14 +47,14 @@ My background in business operations and systems also helps me understand the wo
 
 A selection of Flutter applications demonstrating different areas of mobile development.
 
-| Project | Overview | Focus |
+| Project | Overview | Tests |
 | --- | --- | --- |
-| [Cal AI](https://github.com/eslamahmedfahmy/calories_scaner) | AI-assisted calorie tracking using meal photos and nutrition estimates. | Cubit · AI integration · Charts |
-| [Habitly](https://github.com/eslamahmedfahmy/habit_tracker) | Offline-first habit tracker with streaks, statistics, and reminders. | Riverpod · Local database · Notifications |
-| [Flutter Pokedex](https://github.com/eslamahmedfahmy/pokedex_app) | Animated Pokédex experience with offline caching. | Clean Architecture · BLoC · Hive · Dio |
-| [Chat App](https://github.com/eslamahmedfahmy/chat_app-fully-functional) | Messaging application with authentication and media sharing. | Firebase · FCM |
-| [Bookly](https://github.com/eslamahmedfahmy/bookly_app) | Book discovery and search application. | BLoC · Dio · go_router · Hive |
-| [Adaptive Dashboard](https://github.com/eslamahmedfahmy/adaptive_dashboard) | Finance dashboard with layouts for different screen sizes. | BLoC / Cubit · Responsive UI · Charts |
+| [Cal AI](https://github.com/eslamahmedfahmy/calories_scaner) | AI-assisted calorie tracking using meal photos and nutrition estimates. | 77 |
+| [Habitly](https://github.com/eslamahmedfahmy/habit_tracker) | Offline-first habit tracker with streaks, statistics, and reminders. | 17 |
+| [Flutter Pokedex](https://github.com/eslamahmedfahmy/pokedex_app) | Animated Pokédex experience with offline caching. | 14 |
+| [Chat App](https://github.com/eslamahmedfahmy/chat_app-fully-functional) | Messaging application with authentication and media sharing. | 15 |
+| [Bookly](https://github.com/eslamahmedfahmy/bookly_app) | Book discovery and search application. | 34 |
+| [Adaptive Dashboard](https://github.com/eslamahmedfahmy/adaptive_dashboard) | Finance dashboard with layouts for different screen sizes. | 14 |
 
 ### More projects
 
@@ -72,7 +71,8 @@ I'm interested in connecting with developers, exchanging ideas, and exploring me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/eslamfahmy1">LinkedIn</a> ·
-  <a href="https://github.com/eslamahmedfahmy">GitHub</a>
+  <a href="https://github.com/eslamahmedfahmy">GitHub</a> ·
+  <a href="mailto:eslam50080@yahoo.com">eslam50080@yahoo.com</a>
 </p>
 
 <p align="center"><i>Building better applications, one feature at a time.</i></p>
