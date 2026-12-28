@@ -55,6 +55,7 @@ A selection of Flutter applications demonstrating different areas of mobile deve
 | [Chat App](https://github.com/eslamahmedfahmy/chat_app-fully-functional) | Messaging application with authentication and media sharing. | 15 |
 | [Bookly](https://github.com/eslamahmedfahmy/bookly_app) | Book discovery and search application. | 34 |
 | [Adaptive Dashboard](https://github.com/eslamahmedfahmy/adaptive_dashboard) | Finance dashboard with layouts for different screen sizes. | 16 |
+| [Shop App](https://github.com/eslamahmedfahmy/e_commerce-app) | Shopping app with its own REST backend: catalog, cart, orders and a delivery map. | 4 |
 
 ### More projects
 
